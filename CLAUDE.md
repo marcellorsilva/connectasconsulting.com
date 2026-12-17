@@ -23,6 +23,6 @@ Site institucional da Connectas (connectasconsulting.com), em inglês e portugu�
 - **Formulários de contato**: sem a opção "Relocation & property platform (white label)" / "Plataforma de realocação e imóveis (white label)".
 - **Banner "Integrated websites, systems & apps"** depois da abertura: foi testado e removido a pedido. Não recolocar nesse formato.
 
-## CONNECTAS standard v2.0 (mandatory)
+## CONNECTAS standard v2.1 (mandatory)
 
-This site follows the CONNECTAS Intelligent Experience Standard v2.0. The full text is internal and is kept only in the CONNECTAS project files; it is deliberately not stored in this public repository. Load the `connectas-intelligent-experience` skill before changing the site.
+This site follows the CONNECTAS Intelligent Experience Standard v2.1 (including security, reliability and product excellence). The full text is internal and is kept only in the CONNECTAS project files; it is deliberately not stored in this public repository. Load the `connectas-intelligent-experience` skill before changing the site.
